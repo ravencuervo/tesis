@@ -1,0 +1,112 @@
+.site-footer {
+    background-image: url('/images/footer-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #0f172a;
+    /* Fallback */
+    padding: 5rem 0 2rem;
+    margin-top: 4rem;
+    color: #e2e8f0;
+    position: relative;
+}
+
+/* Overlay dark para mejorar legibilidad */
+.site-footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(15, 23, 42, 0.85);
+    z-index: 0;
+}
+
+.site-footer .container {
+    position: relative;
+    z-index: 1;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.footer-brand-col h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.footer-brand-col span {
+    color: #ffd700;
+    /* Dorado para resaltar en oscuro */
+}
+
+.footer-bio {
+    color: #cbd5e1;
+    font-size: 0.95rem;
+    max-width: 300px;
+}
+
+.site-footer h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: #fff;
+    font-weight: 600;
+}
+
+.footer-links-col ul,
+.footer-contact-col ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.footer-links-col a,
+.footer-contact-col li {
+    color: #cbd5e1;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links-col a:hover {
+    color: #ffd700;
+    padding-left: 5px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 0.5rem;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: #ffd700;
+    color: #1a1a1a;
+    border-color: #ffd700;
+    transform: translateY(-3px);
+}
+
+.footer-copyright {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
